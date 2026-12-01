@@ -17,21 +17,40 @@ public class CoinChange {
             throw new IllegalArgumentException("amount must be non-negative");
         }
         int[] dp = new int[amount + 1];
-        Arrays.fill(dp, amount + 1);
+        Arrays.fill(dp, Integer.MAX_VALUE);
         dp[0] = 0;
         for (int i = 1; i <= amount; i++) {
             for (int coin : coins) {
-                if (coin <= i) {
+                if (coin <= i && dp[i - coin] != Integer.MAX_VALUE) {
                     dp[i] = Math.min(dp[i], dp[i - coin] + 1);
                 }
             }
         }
-        return dp[amount] > amount ? -1 : dp[amount];
+        return dp[amount] == Integer.MAX_VALUE ? -1 : dp[amount];
+    }
+
+    // This is how algo changes if we're with the bounded amount of coins i.e. only one of each nominal - it's knapsack taks now
+    public int coinChangeKnapsack(int[] coins, int amount) {
+        int[] dp = new int[amount + 1];
+        Arrays.fill(dp, Integer.MAX_VALUE);
+        dp[0] = 0;
+
+        for (int coin : coins) {
+            for (int i = amount; i >= coin; i--) {
+                if (dp[i - coin] != Integer.MAX_VALUE) {
+                    dp[i] = Math.min(dp[i], dp[i - coin] + 1);
+                }
+            }
+        }
+
+        return dp[amount] == Integer.MAX_VALUE ? -1 : dp[amount];
     }
 
     public static void main(String[] args) {
         CoinChange solution = new CoinChange();
         System.out.println(solution.coinChange(new int[]{1, 2, 5}, 11));
+        System.out.println(solution.coinChange(new int[]{2, 5}, 9));
+        System.out.println(solution.coinChange(new int[]{2, 5}, 10));
         System.out.println(solution.coinChange(new int[]{2}, 3));
         System.out.println(solution.coinChange(new int[]{1}, 0));
     }

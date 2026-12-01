@@ -101,20 +101,20 @@ I'd rather see you spend:
 56. Subsets *
 57. Combination Sum *
 58. Permutations  *
-59. Subsets II
-60. Word Search
-61. Palindrome Partitioning
-62. N-Queens
+59. Subsets II *
+60. Word Search *
+61. Palindrome Partitioning *
+62. N-Queens *
 
 ## Graphs
 63. Number of Islands *
 64. Clone Graph *
-65. Max Area of Island
-66. Pacific Atlantic Water Flow
-67. Course Schedule
-68. Rotting Oranges
-69. Word Ladder
-70. Graph Valid Tree
+65. Max Area of Island *
+66. Pacific Atlantic Water Flow *
+67. Course Schedule *
+68. Rotting Oranges *
+69. Word Ladder *
+70. Graph Valid Tree *
 
 ## Advanced Graphs
 71. Network Delay Time *
@@ -124,18 +124,18 @@ I'd rather see you spend:
 73. Climbing Stairs *
 74. House Robber *
 75. House Robber II *
-76. Longest Palindromic Substring
-77. Decode Ways
-78. Coin Change
-79. Word Break
-80. Longest Increasing Subsequence
+76. Longest Palindromic Substring *
+77. Decode Ways *
+78. Coin Change *
+79. Word Break *
+80. Longest Increasing Subsequence *
 
 ## 2-D Dynamic Programming
 81. Unique Paths *
 82. Longest Common Subsequence *
 83. Best Time to Buy and Sell Stock with Cooldown ?
-84. Edit Distance
-85. Target Sum
+84. Edit Distance *
+85. Target Sum 
 
 ## Greedy
 86. Maximum Subarray (Kadane's Algorithm) *

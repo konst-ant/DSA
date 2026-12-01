@@ -37,5 +37,6 @@ public class DecodeWays {
         System.out.println(solution.numDecodings("12"));
         System.out.println(solution.numDecodings("226"));
         System.out.println(solution.numDecodings("06"));
+        System.out.println(solution.numDecodings("12501"));
     }
 }
