@@ -36,14 +36,14 @@ I'd rather see you spend:
 
 ## Two Pointers
 9. Valid Palindrome *
-10. 3Sum *
+10. 3Sum * !
 11. Container With Most Water *
-12. Trapping Rain Water *
+12. Trapping Rain Watfer * !
 13. Sort Colors
 
 ## Sliding Window
 14. Best Time to Buy and Sell Stock *
-15. Longest Substring Without Repeating Characters *
+15. Longest Substring Without Repeating Characters * ?
 16. Longest Repeating Character Replacement *
 17. Permutation in String *
 18. Minimum Window Substring
@@ -57,7 +57,7 @@ I'd rather see you spend:
 
 ## Binary Search
 24. Binary Search *
-25. Search in Rotated Sorted Array  *
+25. Search in Rotated Sorted Array  * !
 26. Find Minimum in Rotated Sorted Array *
 27. Search a 2D Matrix *
 28. Koko Eating Bananas *
@@ -79,7 +79,7 @@ I'd rather see you spend:
 40. Same Tree *
 41. Subtree of Another Tree *
 42. Lowest Common Ancestor of a Binary Search Tree *
-43. Binary Tree Level Order Traversal *
+43. Binary Tree Level Order Traversal * !
 44. Validate Binary Search Tree *
 45. Kth Smallest Element in a BST *
 46. Binary Tree Maximum Path Sum *

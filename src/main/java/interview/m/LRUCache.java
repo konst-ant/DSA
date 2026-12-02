@@ -11,7 +11,7 @@ public class LRUCache<K, V> {
 
 
 	public LRUCache() {
-		linkedHashMap = new LinkedHashMap<K, V>(100, 0.75f, true) {
+		linkedHashMap = new LinkedHashMap<K, V>(134, 0.75f, true) {
 			@Override
 			protected boolean removeEldestEntry(Map.Entry<K, V> eldest) {
 				// Note removeEldestEntry is called after element inserted into the map, so check by ">" not ==

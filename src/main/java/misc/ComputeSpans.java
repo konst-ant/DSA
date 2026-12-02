@@ -63,36 +63,30 @@ public class ComputeSpans {
         return result;
     }
 
+
     public int[] solution2(int[] shareCourseDaily) {
 
-        // test sequence: 7, 5, 2, 3, 2, 4, 6
-
         int[] result = new int[shareCourseDaily.length];
+        Stack<Integer> D = new Stack<>();
 
         for (int i = 0; i < shareCourseDaily.length; i++) {
 
-            boolean done = false;
-            int h;
-
-            while (!D.isEmpty() && !done) {
-                if (shareCourseDaily[i] >= shareCourseDaily[D.peek()]) {
-                    D.pop();
-                } else {
-                    done = true;
-                }
+            while (!D.isEmpty() && shareCourseDaily[i] >= shareCourseDaily[D.peek()]) {
+                D.pop();
             }
 
             if (D.isEmpty()) {
-                result[i] = -1;
+                result[i] = i + 1;
             } else {
-                h = D.peek();
-                result[i] = i - h;
+                result[i] = i - D.peek();
             }
+
             D.push(i);
         }
 
         return result;
     }
+
 
     public static void main(String[] args) {
         ComputeSpans computeSpans = new ComputeSpans();
