@@ -83,7 +83,7 @@ I'd rather see you spend:
 44. Validate Binary Search Tree *
 45. Kth Smallest Element in a BST *
 46. Binary Tree Maximum Path Sum *
-47. Serialize and Deserialize Binary Tree
+47. Serialize and Deserialize Binary Tree *
 
 ## Tries
 48. Implement Trie (Prefix Tree) *
